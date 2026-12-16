@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 900 900">
+  <title>J</title>
+  <rect width="900" height="900" fill="#ffbd2f"/>
+  <!-- Archivo Black, see ../fonts/Archivo-Black-OFL.txt -->
+  <path fill="#171512" transform="translate(123 788) scale(1 -1)" d="M593 239 Q593 110 519.5 49 Q446 -12 308 -12 Q170 -12 96.5 49 Q23 110 23 239 V248 H230 V240 Q230 193 247.5 173 Q265 153 301 153 Q337 153 354.5 173 Q372 193 372 240 V688 H593 Z"/>
+</svg>
