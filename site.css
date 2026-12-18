@@ -70,13 +70,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 
 .intro p + p { margin-top: .55em; }
 
-.intro .guide {
-  --marker: #ffbd2f;
-  display: inline-block;
-  margin-top: 14px;
-  font-size: clamp(15px, 1.22vw, 18px);
-  letter-spacing: normal;
-}
+.intro .guide { --marker: #ffbd2f; }
 
 main { padding-bottom: clamp(56px, 8vw, 126px); }
 .project {
@@ -148,6 +142,7 @@ main { padding-bottom: clamp(56px, 8vw, 126px); }
   pointer-events: auto;
 }
 
+.intro-links,
 .project-links {
   display: flex;
   flex-wrap: wrap;
@@ -155,6 +150,11 @@ main { padding-bottom: clamp(56px, 8vw, 126px); }
   margin-top: 15px;
   gap: 7px 16px;
   font-size: clamp(15px, 1.22vw, 18px);
+}
+
+.intro-links {
+  margin-top: 14px;
+  letter-spacing: normal;
 }
 
 .guide {
